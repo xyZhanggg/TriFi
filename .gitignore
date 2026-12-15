@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Data, caches, and run outputs are never committed
+data/
+cache/
+runs/
+outputs/
+checkpoints*/
+*.pt
+*.pth
+*.npy
+*.npz
+*.mat
+*.dat
+*.log
+*.tmp*
+
+# Editors and OS
+.DS_Store
+.ipynb_checkpoints/
+.idea/
+.vscode/
